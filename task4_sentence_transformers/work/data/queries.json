@@ -6,8 +6,7 @@
     "query": "Как записать загрузку GPU в файл во время обучения через nvidia-smi?",
     "relevant": {
       "operations/projects/gpu-performance-check": "Есть пример nvidia-smi dmon с записью stdout.txt во время обучения."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q02",
@@ -16,8 +15,7 @@
     "query": "Почему одни машины в списке запускаются сразу, а другие приходится ждать?",
     "relevant": {
       "operations/projects/control-compute-resources": "Описаны зелёные, жёлтые и красные конфигурации и время их выделения."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q03",
@@ -26,8 +24,7 @@
     "query": "Можно ли перейти на другую вычислительную машину и сохранить уже созданные переменные ноутбука?",
     "relevant": {
       "operations/projects/control-compute-resources": "Явно сказано, что сменить конфигурацию с сохранением состояния интерпретатора нельзя."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q04",
@@ -36,8 +33,7 @@
     "query": "Какие конфигурации предлагают GPU A100 и сколько у них видеопамяти?",
     "relevant": {
       "concepts/configurations": "Таблица конфигураций содержит A100, число GPU и VRAM."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q05",
@@ -46,8 +42,7 @@
     "query": "В ноутбуке не хватает библиотеки для графиков. Как добавить её и обновить окружение?",
     "relevant": {
       "operations/projects/install-dependencies": "Установка через %pip и повторная инициализация Kernel после установки."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q06",
@@ -56,8 +51,7 @@
     "query": "Проекту нужна другая версия Python: как переключить её через готовый образ?",
     "relevant": {
       "operations/projects/python-version": "Выбор шаблона Docker-образа с нужной версией Python и активация."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q07",
@@ -67,8 +61,7 @@
     "relevant": {
       "operations/user-images": "Пошаговое создание образа и применение его к проекту.",
       "concepts/docker": "Описаны настройка окружения, требования и способы хранения Docker-образов."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q08",
@@ -79,8 +72,7 @@
       "concepts/jobs/environment": "Автоматическая сборка Python-окружения с env.python: auto.",
       "operations/projects/work-with-jobs": "Пример запуска задания с автоматической передачей кода и зависимостей.",
       "concepts/jobs/index": "Конфигурация задания содержит параметры автоматической сборки окружения."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q09",
@@ -90,8 +82,7 @@
     "relevant": {
       "operations/data/s3-connectors": "Создание коннектора в режиме чтения и записи, активация и папка /s3/.",
       "concepts/s3-connector": "Коннектор монтирует S3 в файловую систему; режимы чтения и записи."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q10",
@@ -101,8 +92,7 @@
     "relevant": {
       "operations/data/secrets": "Создание секрета и обращение через os.environ.",
       "concepts/secrets": "Секреты предоставляются проекту как переменные окружения."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q11",
@@ -111,8 +101,7 @@
     "query": "В проекте закончилось место для файлов. Где увеличить доступный объём диска?",
     "relevant": {
       "operations/projects/storage-resize": "Шаги изменения размера хранилища проекта и необходимые права."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q12",
@@ -122,8 +111,7 @@
     "relevant": {
       "concepts/filestores": "Файловые хранилища до 8 ТБ, отдельно от проекта, с совместным доступом.",
       "operations/data/filestores": "Создание, активация и предоставление доступа к файловому хранилищу."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q13",
@@ -133,8 +121,7 @@
     "relevant": {
       "operations/projects/work-with-jobs": "Пример config.yaml и datasphere project job execute.",
       "concepts/jobs/cli": "CLI описывает команду execute и файл конфигурации."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q14",
@@ -145,8 +132,7 @@
       "operations/projects/use-job-results": "download-files и download_job_files скачивают результаты завершённых заданий.",
       "concepts/jobs/cli": "Документирован download-files для результатов и логов.",
       "operations/projects/work-with-jobs": "Выходные файлы задания возвращаются локально; пример model.zip."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q15",
@@ -155,8 +141,7 @@
     "query": "Как запускать обучение каждый день автоматически и не занимать процесс ожиданием его завершения?",
     "relevant": {
       "concepts/jobs/airflow": "DAG с расписанием и неблокирующий вызов с Airflow Sensor."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q16",
@@ -165,8 +150,7 @@
     "query": "Как повторить задание с другими входными файлами и продлить срок хранения его данных?",
     "relevant": {
       "concepts/jobs/fork": "fork_job переопределяет vars; set-data-ttl продлевает хранение для повторного запуска."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q17",
@@ -177,8 +161,7 @@
       "tutorials/node-from-model": "Пошаговое развёртывание ONNX-модели в качестве сервиса.",
       "operations/deploy/node-create": "Создание ноды из модели с поддержкой ONNX.",
       "concepts/deploy/index": "Ноды из моделей обеспечивают API для ONNX и других форматов."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q18",
@@ -189,8 +172,7 @@
       "concepts/deploy/index": "Алиас даёт постоянный эндпоинт и позволяет незаметно заменять ноды.",
       "operations/deploy/alias-update": "Можно менять ноды алиаса и процент запросов каждой ноде.",
       "operations/deploy/alias-create": "Настройка распределения запросов между нодами при создании алиаса."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q19",
@@ -200,8 +182,7 @@
     "relevant": {
       "concepts/deploy/monitoring": "Описаны метрики кодов ответа, времени запросов и дашборды.",
       "concepts/deploy/metrics": "Справочник содержит ошибки инференса и метрики задержек."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q20",
@@ -210,8 +191,7 @@
     "query": "Сервис пока не нужен. Как перестать платить за его вычисления, сохранив настройки для следующего запуска?",
     "relevant": {
       "operations/deploy/node-suspend-resume": "Приостановка останавливает инстансы и тарификацию, сохраняя ноду."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q21",
@@ -220,8 +200,7 @@
     "query": "Нужно пригласить коллегу в проект, но его нет в списке доступных участников. Что делать?",
     "relevant": {
       "operations/projects/add-user": "Для пользователя, которого нет в списке, можно скопировать ссылку-приглашение."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q22",
@@ -231,8 +210,7 @@
     "relevant": {
       "operations/projects/use-shared-resource": "Вкладка Доступные и действие Добавить в проект.",
       "concepts/resources": "Ресурсы сообщества могут использоваться в проектах."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q23",
@@ -242,8 +220,7 @@
     "relevant": {
       "concepts/budget": "Пороги потребления останавливают вычисления, в отличие от уведомлений о бюджете.",
       "operations/projects/restrictions": "Баланс проекта в юнитах; остановка при исчерпании."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   },
   {
     "query_id": "q24",
@@ -252,7 +229,6 @@
     "query": "Хочу работать из VS Code, но выполнять ноутбук в облаке. Какие разрешения нужны и как подключиться?",
     "relevant": {
       "operations/projects/remote-connect": "Разрешение внешних IDE, роли admin/developer и подключение Jupyter Server."
-    },
-    "review": "ai_source_review; human_review_pending"
+    }
   }
 ]

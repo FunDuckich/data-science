@@ -1,0 +1,761 @@
+[
+  {
+    "question": "Добавь игру Factorio, ID factorio, максимум 6 игроков.",
+    "calls": [
+      {
+        "name": "add_game",
+        "args": {
+          "game_id": "factorio",
+          "max_players": 6,
+          "title": "Factorio"
+        },
+        "result": {
+          "_id": "factorio",
+          "title": "Factorio",
+          "max_players": 6,
+          "pcs": []
+        }
+      }
+    ],
+    "answer": "Игра Factorio успешно добавлена. Вместимость: 6 игроков.",
+    "before": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "factorio",
+        "title": "Factorio",
+        "max_players": 6,
+        "pcs": []
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Измени максимум для этой игры на 5.",
+    "calls": [
+      {
+        "name": "set_capacity",
+        "args": {
+          "game_id": "factorio",
+          "max_players": 5
+        },
+        "result": {
+          "_id": "factorio",
+          "title": "Factorio",
+          "max_players": 5,
+          "pcs": []
+        }
+      }
+    ],
+    "answer": "Вместимость игры Factorio изменена на 5 игроков.",
+    "before": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "factorio",
+        "title": "Factorio",
+        "max_players": 6,
+        "pcs": []
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "factorio",
+        "title": "Factorio",
+        "max_players": 5,
+        "pcs": []
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Сколько игроков теперь у Factorio?",
+    "calls": [],
+    "answer": "Теперь у Factorio 5 игроков.",
+    "before": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "factorio",
+        "title": "Factorio",
+        "max_players": 5,
+        "pcs": []
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "factorio",
+        "title": "Factorio",
+        "max_players": 5,
+        "pcs": []
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Удали игру с ID factorio.",
+    "calls": [
+      {
+        "name": "remove_game",
+        "args": {
+          "game_id": "factorio"
+        },
+        "result": {
+          "removed": "factorio"
+        }
+      }
+    ],
+    "answer": "Игра с ID factorio успешно удалена из каталога.",
+    "before": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "factorio",
+        "title": "Factorio",
+        "max_players": 5,
+        "pcs": []
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ]
+  }
+]

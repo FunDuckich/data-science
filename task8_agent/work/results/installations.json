@@ -1,0 +1,766 @@
+[
+  {
+    "question": "Отметь установку Deep Rock Galactic (ID drg) на PC-04, затем подбери игры для компании из четырёх.",
+    "calls": [
+      {
+        "name": "install_game",
+        "args": {
+          "game_id": "drg",
+          "pc": "PC-04"
+        },
+        "result": {
+          "added": true,
+          "game": {
+            "_id": "drg",
+            "title": "Deep Rock Galactic",
+            "max_players": 4,
+            "pcs": [
+              "PC-01",
+              "PC-02",
+              "PC-03",
+              "PC-04"
+            ]
+          }
+        }
+      },
+      {
+        "name": "party_games",
+        "args": {
+          "players": 4
+        },
+        "result": [
+          "Deep Rock Galactic",
+          "Left 4 Dead 2",
+          "Terraria"
+        ]
+      }
+    ],
+    "answer": "Установка Deep Rock Galactic на PC-04 выполнена.  \nДля компании из четырёх игроков подойдут: Deep Rock Galactic, Left 4 Dead 2, Terraria.",
+    "before": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Ещё раз отметь установку drg на PC-04.",
+    "calls": [
+      {
+        "name": "install_game",
+        "args": {
+          "game_id": "drg",
+          "pc": "PC-04"
+        },
+        "result": {
+          "added": false,
+          "game": {
+            "_id": "drg",
+            "title": "Deep Rock Galactic",
+            "max_players": 4,
+            "pcs": [
+              "PC-01",
+              "PC-02",
+              "PC-03",
+              "PC-04"
+            ]
+          }
+        }
+      }
+    ],
+    "answer": "Установка Deep Rock Galactic на PC-04 уже выполнена. Нельзя повторить действие — оно уже присутствует в системе.",
+    "before": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Проверь по карточке drg, на каких ПК она установлена.",
+    "calls": [
+      {
+        "name": "card",
+        "args": {
+          "game_id": "drg"
+        },
+        "result": {
+          "_id": "drg",
+          "title": "Deep Rock Galactic",
+          "max_players": 4,
+          "pcs": [
+            "PC-01",
+            "PC-02",
+            "PC-03",
+            "PC-04"
+          ]
+        }
+      }
+    ],
+    "answer": "Игра Deep Rock Galactic установлена на ПК: PC-01, PC-02, PC-03, PC-04.",
+    "before": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ]
+  },
+  {
+    "question": "Отметь установку drg на PC-99.",
+    "calls": [],
+    "answer": "Ошибка: ПК с ID \"PC-99\" не существует в системе. Установка невозможна.",
+    "before": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ]
+  }
+]

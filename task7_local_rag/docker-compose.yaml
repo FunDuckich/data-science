@@ -1,0 +1,45 @@
+services:
+  jupyter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: task7_local_rag_container
+    depends_on:
+      ollama:
+        condition: service_started
+      ollama-pull:
+        condition: service_completed_successfully
+    environment:
+      JUPYTER_TOKEN: local_rag
+      OLLAMA_HOST: http://ollama:11434
+    ports:
+      - "127.0.0.1:8894:8888"
+    volumes:
+      - ./work:/home/jovyan/work
+      - ../task4_sentence_transformers/work/data:/data4:ro
+      - ../task4_sentence_transformers/work/.cache/huggingface:/home/jovyan/.cache/huggingface
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:0.11.10
+    container_name: task7_local_rag_ollama
+    gpus: all
+    environment:
+      OLLAMA_MAX_LOADED_MODELS: 1
+      OLLAMA_NUM_PARALLEL: 1
+    volumes:
+      - task7_local_rag_ollama:/root/.ollama
+    restart: unless-stopped
+
+  ollama-pull:
+    image: docker/genai:ollama-pull
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      LLM: qwen3:4b-instruct
+    depends_on:
+      - ollama
+
+volumes:
+  task7_local_rag_ollama:
+    external: true
+    name: local_llm_ollama

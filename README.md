@@ -10,3 +10,5 @@
 | [4. Семантический поиск](task4_sentence_transformers/) | Русская документация DataSphere: TF-IDF, три модели Sentence Transformers и два способа разбиения документов |
 | [5. Векторный поиск](task5_faiss_vector_search/) | FAISS: точный поиск, HNSW, IVF, качество, скорость и стоимость построения |
 | [6. Локальные языковые модели](task6_local_llm_ollama/) | NER на CoNLL-2003, Structured Output, сравнение форматов и моделей Ollama |
+| [7. Локальный RAG](task7_local_rag/) | Ответы по документации DataSphere, влияние контекста и формулировки, проверка источников и Chroma |
+| [8. Агент ПК-клуба](task8_agent/) | Каталог игр в MongoDB, вызовы инструментов через Ollama, многошаговые запросы и проверка изменений |

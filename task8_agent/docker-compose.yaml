@@ -1,0 +1,54 @@
+services:
+  jupyter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: task8_agent_container
+    depends_on:
+      mongo:
+        condition: service_started
+      ollama:
+        condition: service_started
+      ollama-pull:
+        condition: service_completed_successfully
+    environment:
+      JUPYTER_TOKEN: agent
+      OLLAMA_HOST: http://ollama:11434
+    ports:
+      - "127.0.0.1:8895:8888"
+    volumes:
+      - ./work:/home/jovyan/work
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:0.11.10
+    container_name: task8_agent_ollama
+    gpus: all
+    environment:
+      OLLAMA_MAX_LOADED_MODELS: 1
+      OLLAMA_NUM_PARALLEL: 1
+    volumes:
+      - task8_agent_ollama:/root/.ollama
+    restart: unless-stopped
+
+  ollama-pull:
+    image: docker/genai:ollama-pull
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      LLM: qwen3:4b-instruct
+    depends_on:
+      - ollama
+
+  mongo:
+    image: mongo:8
+    container_name: task8_agent_mongo
+    volumes:
+      - task8_agent_mongo:/data/db
+    restart: unless-stopped
+
+volumes:
+  task8_agent_ollama:
+    external: true
+    name: local_llm_ollama
+  task8_agent_mongo:
+    name: task8_agent_mongo

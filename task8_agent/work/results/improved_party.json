@@ -1,0 +1,206 @@
+[
+  {
+    "question": "Какие игры мы можем прямо сейчас запустить на четырёх ПК для компании из четырёх?",
+    "calls": [
+      {
+        "name": "find_games",
+        "args": {
+          "players": 4,
+          "title": ""
+        },
+        "result": [
+          {
+            "_id": "l4d2",
+            "title": "Left 4 Dead 2",
+            "max_players": 4,
+            "pcs": [
+              "PC-01",
+              "PC-02",
+              "PC-03",
+              "PC-04"
+            ]
+          },
+          {
+            "_id": "tes",
+            "title": "Terraria",
+            "max_players": 6,
+            "pcs": [
+              "PC-01",
+              "PC-02",
+              "PC-03",
+              "PC-04",
+              "PC-05"
+            ]
+          }
+        ]
+      }
+    ],
+    "answer": "Мы можем запустить:\n\n- Left 4 Dead 2 (4 игрока, 4 ПК)\n- Terraria (6 игроков, 5 ПК — не подходит, так как не хватает ПК)\n\nТолько **Left 4 Dead 2** подходит для 4 игроков на 4 ПК.\n\nОтвет: **Left 4 Dead 2**.",
+    "before": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ],
+    "after": [
+      {
+        "_id": "drg",
+        "title": "Deep Rock Galactic",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "hades",
+        "title": "Hades",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "hades2",
+        "title": "Hades II",
+        "max_players": 1,
+        "pcs": [
+          "PC-01"
+        ]
+      },
+      {
+        "_id": "l4d2",
+        "title": "Left 4 Dead 2",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04"
+        ]
+      },
+      {
+        "_id": "portal",
+        "title": "Portal",
+        "max_players": 1,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      },
+      {
+        "_id": "portal2",
+        "title": "Portal 2",
+        "max_players": 2,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03"
+        ]
+      },
+      {
+        "_id": "stardew",
+        "title": "Stardew Valley",
+        "max_players": 4,
+        "pcs": [
+          "PC-01",
+          "PC-02"
+        ]
+      },
+      {
+        "_id": "tes",
+        "title": "Terraria",
+        "max_players": 6,
+        "pcs": [
+          "PC-01",
+          "PC-02",
+          "PC-03",
+          "PC-04",
+          "PC-05"
+        ]
+      }
+    ]
+  }
+]
